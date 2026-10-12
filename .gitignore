@@ -1,0 +1,33 @@
+# Python/cache and compiled outputs
+__pycache__/
+*.py[cod]
+*.so
+*.o
+*.a
+*.out
+build/
+build-container/
+cpu-test-output/
+# Sampling data is never part of these repositories
+profiles/
+results/
+run/
+done/
+analysis/
+sdk-raw/
+shim-audit/
+*.trace.json
+*.trace.json.gz
+*.csv
+*.jsonl
+*.log
+*.pt
+*.pth
+*.bin
+*.safetensors
+control.json
+sdk-control.json
+instrumentation.json
+*.before.py
+.env
+.env.*

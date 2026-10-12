@@ -1,0 +1,22 @@
+{
+  "headers": {
+    "rocprofiler-sdk/buffer.h": {
+      "sha256": "9c90d106c98cc78e506af9227fa5eee3ec52e2eb2593b24cb839d23aae6f3c03"
+    },
+    "rocprofiler-sdk/fwd.h": {
+      "sha256": "471449a59dd405a6dcd3480694ec768fe87c25e2741c341fffedcba6efb917b9"
+    },
+    "rocprofiler-sdk/defines.h": {
+      "sha256": "9a9dbd01e8d9c5ca2a512dcb74c025220ca7cf83f0c4b0caa68ff84724553163"
+    }
+  },
+  "elf": {
+    "/opt/rocm/lib/rocprofiler-sdk/librocprofiler-sdk-tool.so.1.1.0": {
+      "sha256": "478df9af09b74707652d9d5574ef37151ff1234d09c68843972c1409a505cdd0"
+    },
+    "/opt/rocm/lib/librocprofiler-sdk.so.1.1.0": {
+      "sha256": "40cf6fefffa5e9e8da249dbc1ce6feab0bb2613438caf37b0224d7fce09241e1"
+    }
+  },
+  "page_size": 4096
+}

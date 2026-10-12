@@ -1,0 +1,169 @@
+{
+  "tool": "deepseek-v41-sdk-trace",
+  "contains": "source and instructions only; no traces, results, binaries, credentials or caches",
+  "new_gpu_runs": 0,
+  "source_files": [
+    {
+      "path": ".gitignore",
+      "bytes": 387,
+      "sha256": "e6dcc090df2682bfa0180e887933c167b5a9028cec9c2ccaee49bd4230ce253e",
+      "git_blob_sha1": "e7319a46f48fae85094ad7ff47c5ea1cd2ded6ad"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3934,
+      "sha256": "8fc82010eaedb39f560bda3e1c3fdd31e6e43f81cfde60fb8b242e7810fc6d97",
+      "git_blob_sha1": "7b7db1d2d50b76c9acf17185292f15262a42e00f"
+    },
+    {
+      "path": "analyze_sdk.py",
+      "bytes": 10543,
+      "sha256": "50d5d59e4ef3e041d57aae64c3a422dcf2c8086c0eb9a533a88eada11919d679",
+      "git_blob_sha1": "8ae462291ccf88716a8e7e228643968d41102264"
+    },
+    {
+      "path": "capture.py",
+      "bytes": 2832,
+      "sha256": "e2fb47fa8e91d711c5ffc15d8993d0b37a1ff07c20b503414b7a77c7ec42c035",
+      "git_blob_sha1": "8dd85ff6a5ea972e2685a17ecce2fc5369246957"
+    },
+    {
+      "path": "capture_core.py",
+      "bytes": 5616,
+      "sha256": "245434cb39d04b6efdbae77f9b07530c34083bd3d59d7f449d5f2ea07392165f",
+      "git_blob_sha1": "44cc15e81224e44001cdbc17e97bb787ab09b64c"
+    },
+    {
+      "path": "docs/HY8_USAGE.md",
+      "bytes": 7927,
+      "sha256": "ac4da98d53dbb5c8d78c3459d866e303f4a5611f57aeef0c078ce684b92aef5a",
+      "git_blob_sha1": "adc3eda4fd7a4636a1e517aa19c0ab8041cc65cc"
+    },
+    {
+      "path": "finish.py",
+      "bytes": 3723,
+      "sha256": "04572dff4673f6c08c9464f03c9c30de564f51320965ad787797d389f42a19df",
+      "git_blob_sha1": "a460daed91b70b98d19271e0dcc4964ab6ddba49"
+    },
+    {
+      "path": "prepare.py",
+      "bytes": 3167,
+      "sha256": "8710306810111664db9d1875535c0ff6771eb29091363fa7aa85ee9bd8fcb7e3",
+      "git_blob_sha1": "1efdf31482784346ba91d7f457a60dbcb6dbc74f"
+    },
+    {
+      "path": "qa.py",
+      "bytes": 6371,
+      "sha256": "630b29f0e51e3b42cfb01ee366c97313318851bc27522bfb8a3a4a0055d9c35c",
+      "git_blob_sha1": "37658934bc209e8670f4c37e4be15ca44eb45bff"
+    },
+    {
+      "path": "sdk-buffer-shim/README.md",
+      "bytes": 2056,
+      "sha256": "a81a0c73b09f6716282638b130206b6e4f11491cf5d841d4df408ed8fa6bc3cd",
+      "git_blob_sha1": "049288cca7aa41f193da56c800539e23f2a06431"
+    },
+    {
+      "path": "sdk-buffer-shim/abi/installed-abi-elf.json",
+      "bytes": 731,
+      "sha256": "a758ce14dc86b386ce04cb32fed3623cfb848c572b2ab19d980cbc939550a79f",
+      "git_blob_sha1": "e84a4eaff007e3602267af9947778e5a7f500156"
+    },
+    {
+      "path": "sdk-buffer-shim/audit_logs.py",
+      "bytes": 3766,
+      "sha256": "17110c3df04d025f79eb9e82ab051fcc3f6002a969bde678ab9d2533218d607f",
+      "git_blob_sha1": "8bcc481442d433abde9eaa6812c474d9db0f99c5"
+    },
+    {
+      "path": "sdk-buffer-shim/buffer_shim.c",
+      "bytes": 8164,
+      "sha256": "c512333b7611abd6381825b58dd4510653bb52582958ce7eeb40d21fa21b3a3f",
+      "git_blob_sha1": "6a1f3fafcdf8810d85c4aee59b040050ea800197"
+    },
+    {
+      "path": "sdk-buffer-shim/build.sh",
+      "bytes": 566,
+      "sha256": "75d91cbb38813c78730babe11dbb95e2437978456888ff7640827f62ebd00922",
+      "git_blob_sha1": "216cd1d489d8d085b2c63b94e23865faa6326488"
+    },
+    {
+      "path": "sdk-buffer-shim/include/rocprofiler-sdk/buffer.h",
+      "bytes": 4168,
+      "sha256": "9c90d106c98cc78e506af9227fa5eee3ec52e2eb2593b24cb839d23aae6f3c03",
+      "git_blob_sha1": "35cd06892a6e4cedd11748bd45a1d113867b5f60"
+    },
+    {
+      "path": "sdk-buffer-shim/include/rocprofiler-sdk/defines.h",
+      "bytes": 10001,
+      "sha256": "9a9dbd01e8d9c5ca2a512dcb74c025220ca7cf83f0c4b0caa68ff84724553163",
+      "git_blob_sha1": "cda6d6a88f95a94daa4ee6de9829abf830a70639"
+    },
+    {
+      "path": "sdk-buffer-shim/include/rocprofiler-sdk/fwd.h",
+      "bytes": 40003,
+      "sha256": "471449a59dd405a6dcd3480694ec768fe87c25e2741c341fffedcba6efb917b9",
+      "git_blob_sha1": "d8e3705746200d5bf84ab4d82a20e4a0919788a3"
+    },
+    {
+      "path": "sdk-buffer-shim/prepare_experiment.py",
+      "bytes": 3975,
+      "sha256": "10cf22329378988361a9e7bc99363a6b02bd081eb0c0cf2021dadfd7682a437a",
+      "git_blob_sha1": "b15127a93bb7adab241f499c024988f083a87f4c"
+    },
+    {
+      "path": "sdk-buffer-shim/record_build.py",
+      "bytes": 1092,
+      "sha256": "ca59276a473cde5560779844a05fd650e496855be8bd2b7cf6e570579f91dd24",
+      "git_blob_sha1": "6a6964d62658c94e60c2750d5cc28fad36aa537d"
+    },
+    {
+      "path": "sdk-buffer-shim/tests/mock_main.c",
+      "bytes": 641,
+      "sha256": "07939ba66b734d610c47da3d9379c0dd0d6aba299b80b0804c56662bfe694b76",
+      "git_blob_sha1": "dce2b6c303e2c629b5243afff4688267763015af"
+    },
+    {
+      "path": "sdk-buffer-shim/tests/mock_sdk.c",
+      "bytes": 1526,
+      "sha256": "36a77376eb70ed51c07d2ec176ae08b42c0dec684c784f7f4ae0e06bff07c27f",
+      "git_blob_sha1": "13f5d1ece304e53e2f38ab9923a10718f3e8d3b9"
+    },
+    {
+      "path": "sdk-buffer-shim/tests/mock_tool.c",
+      "bytes": 2221,
+      "sha256": "3891f900e803bc655c466014243b413ece8ac28181373d510a80fc0447ec27a2",
+      "git_blob_sha1": "1e739bab68018b146343e6e348770c341b114ba5"
+    },
+    {
+      "path": "sdk-buffer-shim/tests/test_audit.py",
+      "bytes": 3048,
+      "sha256": "1a7e1ac375f557ffb6ca2f487de1584183be6122b0d1a84dfd1d66aa1391d5fa",
+      "git_blob_sha1": "7d72c680cdf3ecd3f545fffbdb1013c3e70f4c0a"
+    },
+    {
+      "path": "sdk-buffer-shim/tests/test_cpu.py",
+      "bytes": 6413,
+      "sha256": "0d966636cf78ca2e4d6faf9a042c8035804b4f670129b2a192cdbbe387a7004b",
+      "git_blob_sha1": "2418bcaceb47df615fa661191054a593da5a5d86"
+    },
+    {
+      "path": "sdk_batch_markers.py",
+      "bytes": 2723,
+      "sha256": "443ec9ff83e1288e6728dfa3c163b752f3edfbb593a35b5fe12b9fb7c6949dbf",
+      "git_blob_sha1": "1656ca91ac970ba42ae2cdf0099a1c7f539b28cd"
+    },
+    {
+      "path": "start_server.py",
+      "bytes": 7023,
+      "sha256": "0c01b2cad047cb7c9f65d586d7805991f218cde9f912752c411984569764b5f1",
+      "git_blob_sha1": "4ab2aae19930a855ed32246a582b622784c2290f"
+    },
+    {
+      "path": "test_protocol.py",
+      "bytes": 3433,
+      "sha256": "3067d2a02ed40e272db93a82217e6c8c4f22c38f8c0248bd1dc2819560e8cf6d",
+      "git_blob_sha1": "767269d9f8747692a14bf160331208b649eb66e6"
+    }
+  ]
+}
